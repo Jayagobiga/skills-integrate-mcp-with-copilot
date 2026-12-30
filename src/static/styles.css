@@ -16,12 +16,44 @@ body {
 }
 
 header {
+  position: relative;
   text-align: center;
   padding: 20px 0;
   margin-bottom: 30px;
   background-color: #1a237e;
   color: white;
   border-radius: 5px;
+}
+
+.account-menu {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+.account-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px;
+  font-size: 20px;
+}
+
+.account-options {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  z-index: 1;
+  display: grid;
+  gap: 8px;
+  min-width: 150px;
+  padding: 10px;
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.account-options button {
+  width: 100%;
 }
 
 header h1 {
@@ -149,6 +181,30 @@ section h3 {
   font-size: 16px;
 }
 
+dialog {
+  width: min(90vw, 420px);
+  margin: auto;
+  padding: 24px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+dialog h2 {
+  margin-bottom: 20px;
+  color: #1a237e;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
 button {
   background-color: #1a237e;
   color: white;
@@ -190,6 +246,10 @@ button:hover {
 
 .hidden {
   display: none;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 footer {
